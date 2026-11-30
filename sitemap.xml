@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://jihun6598-tech.github.io/chaewoom-smp/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://jihun6598-tech.github.io/chaewoom-smp/images/og-cover.jpg</image:loc>
+      <image:title>광주두피문신 채움스튜디오 SMP 아카데미</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jihun6598-tech.github.io/chaewoom-smp/images/gallery-01-garma.jpg</image:loc>
+      <image:title>광주두피문신 여성 가르마 시술 전후</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jihun6598-tech.github.io/chaewoom-smp/images/gallery-02-jeongsuri.jpg</image:loc>
+      <image:title>광주두피문신 남성 정수리 시술 전후</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jihun6598-tech.github.io/chaewoom-smp/images/gallery-03-hairline-w.jpg</image:loc>
+      <image:title>여성 측두부 헤어라인 두피문신 시술 전후</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jihun6598-tech.github.io/chaewoom-smp/images/gallery-04-sakbal.jpg</image:loc>
+      <image:title>남성 삭발 두피문신 시술 전후</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jihun6598-tech.github.io/chaewoom-smp/images/gallery-05-garma-front.jpg</image:loc>
+      <image:title>여성 가르마 앞머리 라인 보강 시술 전후</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jihun6598-tech.github.io/chaewoom-smp/images/gallery-06-hairline-m.jpg</image:loc>
+      <image:title>남성 헤어라인 두피문신 시술 전후</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jihun6598-tech.github.io/chaewoom-smp/images/gallery-07-jeongsuri-w.jpg</image:loc>
+      <image:title>여성 정수리 두피문신 시술 전후</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jihun6598-tech.github.io/chaewoom-smp/images/gallery-08-sakbal-full.jpg</image:loc>
+      <image:title>전체 삭발 두피문신 시술 전후</image:title>
+    </image:image>
+  </url>
+</urlset>

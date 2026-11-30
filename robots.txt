@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 채움스튜디오 SMP 아카데미 — 광주두피문신
+Sitemap: https://jihun6598-tech.github.io/chaewoom-smp/sitemap.xml
