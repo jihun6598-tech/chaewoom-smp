@@ -16,14 +16,15 @@ work/chaewoom-site/
     ├── hero-clinic.jpg       히어로(대표원장 시술 현장)
     ├── gallery-01~08.jpg     실제 시술 전 · 후 8컷 (900px, JPEG q83, 하단 브랜딩 밴드 제거)
     ├── edu-01~05.jpg         아카데미 교육 현장 5컷
-    ├── logo-cstd-white.png   공식 CSTD 모노그램 — 흰색 (다크 배경용)
-    ├── logo-cstd-dark.png    공식 CSTD 모노그램 — 잉크색 (아이보리 헤더용)
+    ├── logo-cstd-white.png   공식 CSTD 로고(모노그램+워드마크) — 흰색, 투명 1584×960 (다크 배경용)
+    ├── logo-cstd-dark.png    공식 CSTD 로고(모노그램+워드마크) — 잉크색, 투명 1584×960 (아이보리 헤더용)
     ├── favicon.png / favicon-192.png / favicon-512.png
     └── og-cover.jpg          SNS 공유 카드 1200×630
 ```
 
-로고는 `attachments/2026-12-01/IMG_1813`(화이트 로고가 흰 배경에 얹힌 원본)에서
-선(line) 아트를 정밀 추출한 뒤 대비를 정규화해 만듭니다 — `work/chaewoom-site-build/brand_assets_v2.py`.
+로고는 고해상도 원본 `attachments/2026-12-02/45 이미지-74dca4f714ae497bbc6ce1b7e6591574.jpg`
+(검은 배경 + 흰 로고)에서 알파를 추출해 4배 해상도로 재구성합니다 — `work/build_cstd_logo.py`.
+모노그램과 `SMP EDUCATION STUDIO` 워드마크가 함께 들어 있으며, OG 커버는 `work/make_og_20261202.py`.
 
 빌드 도구는 `work/chaewoom-site-build/`에 있습니다(배포 대상 아님).
 
