@@ -965,3 +965,9 @@ ul,ol{margin:0; padding:0; list-style:none}
   .area__media{aspect-ratio:4/3}
   .cta-band__actions .btn{flex:1 1 100%}
 }
+
+/* ---------- light gallery variant (ivory sections) ---------- */
+.gallery--light .shot figcaption{color:var(--txt-soft)}
+.gallery--light .shot figcaption span{color:var(--bronze)}
+.gallery--light .shot__btn::after{background:linear-gradient(to top, rgba(20,20,15,.35), transparent 55%)}
+.gallery__note--light{border-top-color:var(--line-l); color:var(--txt-soft)}

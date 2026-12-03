@@ -33,15 +33,15 @@ work/chaewoom-smp-push/
 
 **index.html — 광주두피문신**
 히어로 → 철학(신뢰) → REALISM → 세 기둥(SMP/EDUCATION/CONSULTING) → 시술 프로그램 4분야(→ smp.html) →
-시술 사례 4컷(→ smp.html#portfolio) → 기준 4원칙 → 아카데미 요약(→ academy.html) → FAQ 5 → 오시는 길
+시술 사례 8컷(→ smp.html#portfolio) → 기준 4원칙 → 아카데미 요약(→ academy.html) → FAQ 5 → 오시는 길
 
 **smp.html — 광주 두피문신 시술 안내**
 히어로 → 부위별 시술(정수리·가르마 / 헤어라인·측두부 / 삭발 / 리페어링·흉터) → 시술 과정 4단계 →
-시술 사례 12컷(필터 · 라이트박스) → FAQ 5 → 상담 CTA → 이어서 볼 페이지
+시술 사례 32컷(부위별 필터 · 라이트박스) → FAQ 5 → 상담 CTA → 이어서 볼 페이지
 
 **academy.html — 광주두피문신수강**
 히어로 + 성과 지표 → CSTD KOREA → 교육 기준 4 → 과정 안내(원데이·쓰리데이 / 6주 단과반 / 12주 정규반) →
-교육 진행 4단계 → 수강 대상 → **CSTD KOREA TEAM**(Teddy · Loki · Kate) → 수강생 현장 6컷 → FAQ 5 → 수강 CTA
+교육 진행 4단계 → 수강 대상 → **CSTD KOREA TEAM**(Teddy · Loki · Kate) → 수강생 현장 9컷 → 아카데미 포트폴리오 8컷 → FAQ 5 → 수강 CTA
 
 ## 표기 기준 (지훈 님 확정)
 
